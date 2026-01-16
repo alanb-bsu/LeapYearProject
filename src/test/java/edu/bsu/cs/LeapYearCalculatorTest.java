@@ -8,10 +8,10 @@ public class LeapYearCalculatorTest {
     @Test
     public void testFizzBuzz() {
         LeapYearCalculator calc = new LeapYearCalculator();
-        Assertions.assertEquals(calc.checkFizzBuzz(3), "Fizz");
-        Assertions.assertEquals(calc.checkFizzBuzz(5), "Buzz");
-        Assertions.assertEquals(calc.checkFizzBuzz(15), "FizzBuzz");
-        Assertions.assertEquals(calc.checkFizzBuzz(0), "0");
+        Assertions.assertEquals("Fizz", calc.checkFizzBuzz(3));
+        Assertions.assertEquals("Buzz", calc.checkFizzBuzz(5));
+        Assertions.assertEquals("FizzBuzz", calc.checkFizzBuzz(15));
+        Assertions.assertEquals("0", calc.checkFizzBuzz(0));
 
     }
 
